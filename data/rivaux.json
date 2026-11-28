@@ -1,52 +1,59 @@
 {
   "clans": [
     {
+      "rang": 621,
+      "nom": "FR adulte",
+      "trophees": 137407,
+      "membres": 49,
+      "nous": false
+    },
+    {
       "rang": 622,
+      "nom": "ATW",
+      "trophees": 137407,
+      "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 623,
       "nom": "Arès",
       "trophees": 137406,
       "membres": 45,
       "nous": false
     },
     {
-      "rang": 623,
-      "nom": "ATW",
-      "trophees": 137404,
-      "membres": 50,
-      "nous": false
-    },
-    {
       "rang": 624,
-      "nom": "BAHAMUT STYLE",
+      "nom": "1000%remplaçant",
       "trophees": 137401,
-      "membres": 50,
+      "membres": 46,
       "nous": false
     },
     {
       "rang": 625,
-      "nom": "French TransiT",
-      "trophees": 137401,
-      "membres": 50,
-      "nous": false
-    },
-    {
-      "rang": 626,
       "nom": "Bzh",
       "trophees": 137400,
       "membres": 50,
       "nous": false
     },
     {
-      "rang": 627,
+      "rang": 626,
       "nom": "Clan Francais",
       "trophees": 137398,
       "membres": 49,
       "nous": true
     },
     {
+      "rang": 627,
+      "nom": "BAHAMUT STYLE",
+      "trophees": 137398,
+      "membres": 50,
+      "nous": false
+    },
+    {
       "rang": 628,
-      "nom": "1000%remplaçant",
-      "trophees": 137395,
-      "membres": 46,
+      "nom": "French TransiT",
+      "trophees": 137397,
+      "membres": 50,
       "nous": false
     },
     {
@@ -58,22 +65,15 @@
     },
     {
       "rang": 630,
-      "nom": "Baguette Game",
-      "trophees": 137375,
+      "nom": "Les Chipmunks",
+      "trophees": 137376,
       "membres": 50,
       "nous": false
     },
     {
       "rang": 631,
-      "nom": "Les Chipmunks",
-      "trophees": 137373,
-      "membres": 50,
-      "nous": false
-    },
-    {
-      "rang": 632,
-      "nom": "Baguette",
-      "trophees": 137372,
+      "nom": "Baguette Game",
+      "trophees": 137374,
       "membres": 50,
       "nous": false
     }
