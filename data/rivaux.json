@@ -1,6 +1,13 @@
 {
   "clans": [
     {
+      "rang": 606,
+      "nom": "Controverse",
+      "trophees": 137431,
+      "membres": 49,
+      "nous": false
+    },
+    {
       "rang": 607,
       "nom": "France",
       "trophees": 137430,
@@ -24,36 +31,36 @@
     {
       "rang": 610,
       "nom": "Baguette Game",
-      "trophees": 137406,
+      "trophees": 137411,
       "membres": 50,
       "nous": false
     },
     {
       "rang": 611,
-      "nom": "FR adulte",
-      "trophees": 137398,
-      "membres": 49,
-      "nous": false
-    },
-    {
-      "rang": 612,
       "nom": "Clan Francais",
       "trophees": 137398,
       "membres": 49,
       "nous": true
     },
     {
-      "rang": 613,
-      "nom": "92i",
+      "rang": 612,
+      "nom": "FR adulte",
       "trophees": 137398,
       "membres": 49,
       "nous": false
     },
     {
-      "rang": 614,
+      "rang": 613,
       "nom": "CASINO",
-      "trophees": 137396,
+      "trophees": 137397,
       "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 614,
+      "nom": "92i",
+      "trophees": 137395,
+      "membres": 49,
       "nous": false
     },
     {
@@ -68,13 +75,6 @@
       "nom": "Les nazguls",
       "trophees": 137372,
       "membres": 49,
-      "nous": false
-    },
-    {
-      "rang": 617,
-      "nom": "Les 50 Gardiens",
-      "trophees": 137371,
-      "membres": 50,
       "nous": false
     }
   ]
