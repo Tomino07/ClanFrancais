@@ -6,7 +6,7 @@
   "trophees": 14000,
   "record": 14000,
   "victoires": 4547,
-  "dons": 18,
+  "dons": 0,
   "deck": [
     {
       "nom": "Mortar",
@@ -49,7 +49,7 @@
     "type": "warDay",
     "jour": 6,
     "semaine": 4,
-    "saison": null
+    "saison": 138
   },
   "mvps": 0,
   "combats": [
@@ -558,5 +558,21 @@
       ]
     }
   ],
-  "guerres": []
+  "guerres": [
+    {
+      "semaine": "Saison 138 – semaine 3",
+      "points": 0,
+      "combats": 0
+    },
+    {
+      "semaine": "Saison 138 – semaine 2",
+      "points": 0,
+      "combats": 0
+    },
+    {
+      "semaine": "Saison 138 – semaine 1",
+      "points": 0,
+      "combats": 0
+    }
+  ]
 }
