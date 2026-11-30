@@ -42,7 +42,15 @@
     }
   ],
   "ligue": 1,
-  "enCours": null,
+  "enCours": {
+    "points": 3100,
+    "combats": 16,
+    "aujourdhui": 4,
+    "type": "warDay",
+    "jour": 6,
+    "semaine": 4,
+    "saison": 138
+  },
   "mvps": 1,
   "combats": [
     {
