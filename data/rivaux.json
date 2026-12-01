@@ -1,58 +1,72 @@
 {
   "clans": [
     {
-      "rang": 603,
+      "rang": 601,
+      "nom": "barbare d'élite",
+      "trophees": 137415,
+      "membres": 47,
+      "nous": false
+    },
+    {
+      "rang": 602,
       "nom": "BS Knights",
       "trophees": 137414,
       "membres": 47,
       "nous": false
     },
     {
-      "rang": 604,
+      "rang": 603,
       "nom": "Baguette",
       "trophees": 137404,
       "membres": 50,
       "nous": false
     },
     {
-      "rang": 605,
+      "rang": 604,
       "nom": "⚜️Fox River⚜️",
       "trophees": 137400,
       "membres": 49,
       "nous": false
     },
     {
-      "rang": 606,
-      "nom": "Les Anarchistes",
-      "trophees": 137399,
-      "membres": 50,
-      "nous": false
-    },
-    {
-      "rang": 607,
+      "rang": 605,
       "nom": "LA TEAM ROYALE",
       "trophees": 137398,
       "membres": 50,
       "nous": false
     },
     {
-      "rang": 608,
+      "rang": 606,
       "nom": "Clan Francais",
       "trophees": 137397,
       "membres": 49,
       "nous": true
     },
     {
-      "rang": 609,
+      "rang": 607,
       "nom": "! Arrakis 8 !",
-      "trophees": 137396,
+      "trophees": 137397,
       "membres": 48,
       "nous": false
     },
     {
-      "rang": 610,
+      "rang": 608,
+      "nom": "Les Anarchistes",
+      "trophees": 137396,
+      "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 609,
       "nom": "1Battable",
       "trophees": 137395,
+      "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 610,
+      "nom": "300 spartiates",
+      "trophees": 137394,
       "membres": 50,
       "nous": false
     },
@@ -61,20 +75,6 @@
       "nom": "8morts6blessés",
       "trophees": 137393,
       "membres": 45,
-      "nous": false
-    },
-    {
-      "rang": 612,
-      "nom": "300 spartiates",
-      "trophees": 137390,
-      "membres": 50,
-      "nous": false
-    },
-    {
-      "rang": 613,
-      "nom": "Roi de Trêfle",
-      "trophees": 137379,
-      "membres": 44,
       "nous": false
     }
   ]
