@@ -1,13 +1,6 @@
 {
   "clans": [
     {
-      "rang": 600,
-      "nom": "All Stars",
-      "trophees": 137569,
-      "membres": 45,
-      "nous": false
-    },
-    {
       "rang": 601,
       "nom": "rois de france",
       "trophees": 137568,
@@ -37,17 +30,17 @@
     },
     {
       "rang": 605,
+      "nom": "FlawLess",
+      "trophees": 137552,
+      "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 606,
       "nom": "Clan Francais",
       "trophees": 137551,
       "membres": 49,
       "nous": true
-    },
-    {
-      "rang": 606,
-      "nom": "FlawLess",
-      "trophees": 137549,
-      "membres": 50,
-      "nous": false
     },
     {
       "rang": 607,
@@ -75,6 +68,13 @@
       "nom": "Bzh",
       "trophees": 137538,
       "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 611,
+      "nom": "68fr",
+      "trophees": 137534,
+      "membres": 49,
       "nous": false
     }
   ]
