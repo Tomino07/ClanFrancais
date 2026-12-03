@@ -1,27 +1,27 @@
 {
   "type": "colosseum",
   "jour": 3,
-  "majAt": "2026-12-03T11:01:29Z",
+  "majAt": "2026-12-03T11:31:02Z",
   "objectif": null,
   "clans": [
     {
-      "nom": "INDIANS",
-      "points": 0,
-      "aujourdhui": 0,
-      "combats": 0,
-      "fini": false,
-      "nous": false
-    },
-    {
       "nom": "Clan Francais",
-      "points": 0,
+      "points": 500,
       "aujourdhui": 0,
-      "combats": 0,
+      "combats": 4,
       "fini": false,
       "nous": true
     },
     {
       "nom": "DARK",
+      "points": 300,
+      "aujourdhui": 0,
+      "combats": 2,
+      "fini": false,
+      "nous": false
+    },
+    {
+      "nom": "INDIANS",
       "points": 0,
       "aujourdhui": 0,
       "combats": 0,

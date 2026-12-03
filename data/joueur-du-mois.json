@@ -1,8 +1,17 @@
 {
   "mois": "2026-12",
   "libelle": "décembre 2026",
-  "majAt": "2026-12-03T11:02:14.216Z",
+  "majAt": "2026-12-03T11:31:46.027Z",
   "classement": [
+    {
+      "tag": "PPRJ9RGV",
+      "nom": "baboon",
+      "role": "member",
+      "guerre": 500,
+      "dons": 0,
+      "trophees": 0,
+      "score": 50
+    },
     {
       "tag": "8GGQG28YU",
       "nom": "grand-père",
@@ -38,15 +47,6 @@
       "dons": 96,
       "trophees": 0,
       "score": 17
-    },
-    {
-      "tag": "2V0G2JUPV",
-      "nom": "sky",
-      "role": "member",
-      "guerre": 0,
-      "dons": 88,
-      "trophees": 0,
-      "score": 15
     }
   ],
   "historique": [
