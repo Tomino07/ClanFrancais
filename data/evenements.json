@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-10-26T10:01:55.972Z",
-  "type": "guerre",
-  "place": 3,
-  "saison": 137,
-  "semaine": 3,
-  "trophees": -5
- },
- {
   "date": "2026-10-27T00:01:57.802Z",
   "type": "ligue",
   "tag": "LCUPLPR09",
@@ -280,6 +272,13 @@
   "type": "ligue",
   "tag": "ULRRGGQLY",
   "nom": "Filon-69 (2)",
+  "ligue": 3
+ },
+ {
+  "date": "2026-12-04T18:54:04.632Z",
+  "type": "ligue",
+  "tag": "J898RQQVY",
+  "nom": "Mura",
   "ligue": 3
  }
 ]
