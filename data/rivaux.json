@@ -1,8 +1,15 @@
 {
   "clans": [
     {
-      "rang": 661,
+      "rang": 660,
       "nom": "bordeaux",
+      "trophees": 137358,
+      "membres": 49,
+      "nous": false
+    },
+    {
+      "rang": 661,
+      "nom": "ASSE",
       "trophees": 137355,
       "membres": 49,
       "nous": false
@@ -24,56 +31,49 @@
     {
       "rang": 664,
       "nom": "9kTornado",
-      "trophees": 137354,
+      "trophees": 137351,
       "membres": 50,
       "nous": false
     },
     {
       "rang": 665,
-      "nom": "ASSE",
-      "trophees": 137350,
-      "membres": 49,
-      "nous": false
-    },
-    {
-      "rang": 666,
       "nom": "Clan Francais",
       "trophees": 137338,
       "membres": 49,
       "nous": true
     },
     {
-      "rang": 667,
+      "rang": 666,
       "nom": "C B L",
       "trophees": 137336,
       "membres": 50,
       "nous": false
     },
     {
-      "rang": 668,
+      "rang": 667,
       "nom": "king2017",
       "trophees": 137335,
       "membres": 49,
       "nous": false
     },
     {
-      "rang": 669,
-      "nom": "! Arrakis 11 !",
-      "trophees": 137332,
-      "membres": 48,
-      "nous": false
-    },
-    {
-      "rang": 670,
+      "rang": 668,
       "nom": "Gel a Rage",
       "trophees": 137329,
       "membres": 46,
       "nous": false
     },
     {
-      "rang": 671,
-      "nom": "volcan auvergne",
+      "rang": 669,
+      "nom": "! Arrakis 11 !",
       "trophees": 137329,
+      "membres": 48,
+      "nous": false
+    },
+    {
+      "rang": 670,
+      "nom": "volcan auvergne",
+      "trophees": 137328,
       "membres": 50,
       "nous": false
     }
