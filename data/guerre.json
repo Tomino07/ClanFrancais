@@ -1,14 +1,14 @@
 {
   "type": "colosseum",
-  "jour": 5,
-  "majAt": "2026-12-06T09:30:56Z",
+  "jour": 6,
+  "majAt": "2026-12-06T10:01:06Z",
   "objectif": null,
   "clans": [
     {
       "nom": "INDIANS",
-      "points": 4750,
+      "points": 4850,
       "aujourdhui": 0,
-      "combats": 12,
+      "combats": 1,
       "fini": false,
       "nous": false
     },
@@ -16,7 +16,7 @@
       "nom": "Clan Francais",
       "points": 4350,
       "aujourdhui": 0,
-      "combats": 6,
+      "combats": 0,
       "fini": false,
       "nous": true
     },
@@ -24,7 +24,7 @@
       "nom": "akacze spustacz",
       "points": 2900,
       "aujourdhui": 0,
-      "combats": 4,
+      "combats": 0,
       "fini": false,
       "nous": false
     },
@@ -32,7 +32,7 @@
       "nom": "Deutschland",
       "points": 1100,
       "aujourdhui": 0,
-      "combats": 1,
+      "combats": 0,
       "fini": false,
       "nous": false
     },
