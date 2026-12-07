@@ -1,6 +1,13 @@
 {
   "clans": [
     {
+      "rang": 777,
+      "nom": "3ème compagnie",
+      "trophees": 136968,
+      "membres": 50,
+      "nous": false
+    },
+    {
       "rang": 778,
       "nom": "Clan sans GDC",
       "trophees": 136963,
@@ -30,30 +37,30 @@
     },
     {
       "rang": 782,
-      "nom": "volcan auvergne",
-      "trophees": 136944,
-      "membres": 49,
-      "nous": false
-    },
-    {
-      "rang": 783,
       "nom": "Clan Francais",
       "trophees": 136941,
       "membres": 48,
       "nous": true
     },
     {
-      "rang": 784,
+      "rang": 783,
       "nom": "Montpellier",
       "trophees": 136940,
       "membres": 47,
       "nous": false
     },
     {
-      "rang": 785,
+      "rang": 784,
       "nom": "Auxerre Dead",
       "trophees": 136939,
       "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 785,
+      "nom": "volcan auvergne",
+      "trophees": 136938,
+      "membres": 49,
       "nous": false
     },
     {
@@ -68,13 +75,6 @@
       "nom": "Avengems",
       "trophees": 136931,
       "membres": 44,
-      "nous": false
-    },
-    {
-      "rang": 788,
-      "nom": "Actifs Elite 2",
-      "trophees": 136931,
-      "membres": 50,
       "nous": false
     }
   ]
