@@ -6,7 +6,7 @@
   "trophees": 14000,
   "record": 14000,
   "victoires": 29095,
-  "dons": 0,
+  "dons": 15,
   "deck": [
     {
       "nom": "Firecracker",
@@ -41,8 +41,16 @@
       "image": "https://api-assets.clashroyale.com/cards/300/Y4yWvdwBCg2FpAZgs8T09Gy34WOwpLZW-ttL52Ae8NE.png"
     }
   ],
-  "ligue": 7,
-  "enCours": null,
+  "ligue": 1,
+  "enCours": {
+    "points": 0,
+    "combats": 0,
+    "aujourdhui": 0,
+    "type": "training",
+    "jour": 0,
+    "semaine": 1,
+    "saison": 139
+  },
   "mvps": 0,
   "combats": [
     {
