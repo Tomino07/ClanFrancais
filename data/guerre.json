@@ -1,48 +1,48 @@
 {
-  "type": "colosseum",
-  "jour": 6,
-  "majAt": "2026-12-07T09:31:03Z",
-  "objectif": null,
+  "type": "training",
+  "jour": 0,
+  "majAt": "2026-12-07T10:30:58Z",
+  "objectif": 10000,
   "clans": [
     {
-      "nom": "INDIANS",
-      "points": 7650,
+      "nom": "Clash of Zuens",
+      "points": 0,
       "aujourdhui": 0,
-      "combats": 19,
+      "combats": 0,
+      "fini": false,
+      "nous": false
+    },
+    {
+      "nom": "Eesti Leegion",
+      "points": 0,
+      "aujourdhui": 0,
+      "combats": 0,
+      "fini": false,
+      "nous": false
+    },
+    {
+      "nom": "Starcraft Maui",
+      "points": 0,
+      "aujourdhui": 0,
+      "combats": 0,
+      "fini": false,
+      "nous": false
+    },
+    {
+      "nom": "Fortnite Gamers",
+      "points": 0,
+      "aujourdhui": 0,
+      "combats": 0,
       "fini": false,
       "nous": false
     },
     {
       "nom": "Clan Francais",
-      "points": 4550,
-      "aujourdhui": 0,
-      "combats": 2,
-      "fini": false,
-      "nous": true
-    },
-    {
-      "nom": "akacze spustacz",
-      "points": 4300,
-      "aujourdhui": 0,
-      "combats": 8,
-      "fini": false,
-      "nous": false
-    },
-    {
-      "nom": "Deutschland",
-      "points": 2400,
-      "aujourdhui": 0,
-      "combats": 8,
-      "fini": false,
-      "nous": false
-    },
-    {
-      "nom": "DARK",
-      "points": 500,
+      "points": 0,
       "aujourdhui": 0,
       "combats": 0,
       "fini": false,
-      "nous": false
+      "nous": true
     }
   ]
 }
