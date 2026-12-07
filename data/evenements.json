@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-02T06:31:34.556Z",
-  "type": "ligue",
-  "tag": "QC8Q0PQV2",
-  "nom": "Blanche neige",
-  "ligue": 6
- },
- {
   "date": "2026-11-02T09:52:29.130Z",
   "type": "guerre",
   "place": 3,
@@ -280,5 +273,13 @@
   "tag": "ULRRGGQLY",
   "nom": "Filon-69 (2)",
   "ligue": 6
+ },
+ {
+  "date": "2026-12-07T10:01:43.628Z",
+  "type": "guerre",
+  "place": 2,
+  "saison": 138,
+  "semaine": 5,
+  "trophees": 50
  }
 ]

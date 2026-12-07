@@ -42,15 +42,7 @@
     }
   ],
   "ligue": 1,
-  "enCours": {
-    "points": 300,
-    "combats": 2,
-    "aujourdhui": 0,
-    "type": "colosseum",
-    "jour": 6,
-    "semaine": 5,
-    "saison": 138
-  },
+  "enCours": null,
   "mvps": 0,
   "combats": [
     {
@@ -495,6 +487,11 @@
     }
   ],
   "guerres": [
+    {
+      "semaine": "Saison 138 – semaine 5",
+      "points": 300,
+      "combats": 2
+    },
     {
       "semaine": "Saison 138 – semaine 4",
       "points": 0,
