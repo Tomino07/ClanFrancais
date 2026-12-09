@@ -1,66 +1,59 @@
 {
   "clans": [
     {
-      "rang": 801,
+      "rang": 802,
+      "nom": "Nordistes",
+      "trophees": 136970,
+      "membres": 48,
+      "nous": false
+    },
+    {
+      "rang": 803,
       "nom": "les affrenchis",
       "trophees": 136964,
       "membres": 50,
       "nous": false
     },
     {
-      "rang": 802,
-      "nom": "Nordistes",
-      "trophees": 136964,
-      "membres": 48,
-      "nous": false
-    },
-    {
-      "rang": 803,
+      "rang": 804,
       "nom": "45",
       "trophees": 136963,
       "membres": 47,
       "nous": false
     },
     {
-      "rang": 804,
+      "rang": 805,
       "nom": "! Arrakis Z !",
       "trophees": 136959,
       "membres": 43,
       "nous": false
     },
     {
-      "rang": 805,
+      "rang": 806,
       "nom": "Les Zuluberlus",
-      "trophees": 136957,
+      "trophees": 136958,
       "membres": 50,
       "nous": false
     },
     {
-      "rang": 806,
+      "rang": 807,
       "nom": "Clan Francais",
       "trophees": 136954,
       "membres": 48,
       "nous": true
     },
     {
-      "rang": 807,
+      "rang": 808,
       "nom": "LA TERRE DE FEU",
-      "trophees": 136953,
+      "trophees": 136954,
       "membres": 49,
       "nous": false
     },
     {
-      "rang": 808,
-      "nom": "Montpellier",
-      "trophees": 136951,
-      "membres": 47,
-      "nous": false
-    },
-    {
       "rang": 809,
-      "nom": "Breizh Royale",
-      "trophees": 136950,
-      "membres": 50,
+      "nom": "Montpellier",
+      "trophees": 136954,
+      "membres": 47,
       "nous": false
     },
     {
@@ -75,6 +68,13 @@
       "nom": "BABA COOL",
       "trophees": 136945,
       "membres": 47,
+      "nous": false
+    },
+    {
+      "rang": 812,
+      "nom": "Breizh Royale",
+      "trophees": 136943,
+      "membres": 50,
       "nous": false
     }
   ]
