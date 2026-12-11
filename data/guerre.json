@@ -1,7 +1,7 @@
 {
   "type": "warDay",
   "jour": 4,
-  "majAt": "2026-12-11T21:01:09Z",
+  "majAt": "2026-12-11T21:31:05Z",
   "objectif": 10000,
   "clans": [
     {
@@ -15,8 +15,8 @@
     {
       "nom": "Starcraft Maui",
       "points": 1912,
-      "aujourdhui": 0,
-      "combats": 0,
+      "aujourdhui": 100,
+      "combats": 1,
       "fini": false,
       "nous": false
     },
@@ -31,8 +31,8 @@
     {
       "nom": "Fortnite Gamers",
       "points": 600,
-      "aujourdhui": 0,
-      "combats": 0,
+      "aujourdhui": 200,
+      "combats": 1,
       "fini": false,
       "nous": false
     },
