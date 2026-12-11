@@ -1,48 +1,48 @@
 {
   "type": "warDay",
-  "jour": 3,
-  "majAt": "2026-12-11T09:30:58Z",
+  "jour": 4,
+  "majAt": "2026-12-11T10:01:11Z",
   "objectif": 10000,
   "clans": [
     {
-      "nom": "Clash of Zuens",
-      "points": 0,
+      "nom": "Eesti Leegion",
+      "points": 3088,
       "aujourdhui": 0,
       "combats": 0,
       "fini": false,
       "nous": false
     },
     {
-      "nom": "Eesti Leegion",
-      "points": 0,
-      "aujourdhui": 1500,
-      "combats": 9,
-      "fini": false,
-      "nous": false
-    },
-    {
       "nom": "Starcraft Maui",
-      "points": 0,
-      "aujourdhui": 900,
-      "combats": 6,
-      "fini": false,
-      "nous": false
-    },
-    {
-      "nom": "Fortnite Gamers",
-      "points": 0,
-      "aujourdhui": 650,
-      "combats": 4,
+      "points": 1912,
+      "aujourdhui": 0,
+      "combats": 0,
       "fini": false,
       "nous": false
     },
     {
       "nom": "Clan Francais",
-      "points": 0,
-      "aujourdhui": 700,
-      "combats": 4,
+      "points": 1000,
+      "aujourdhui": 0,
+      "combats": 0,
       "fini": false,
       "nous": true
+    },
+    {
+      "nom": "Fortnite Gamers",
+      "points": 600,
+      "aujourdhui": 0,
+      "combats": 0,
+      "fini": false,
+      "nous": false
+    },
+    {
+      "nom": "Clash of Zuens",
+      "points": 59,
+      "aujourdhui": 0,
+      "combats": 0,
+      "fini": false,
+      "nous": false
     }
   ]
 }
