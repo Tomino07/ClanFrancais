@@ -1,9 +1,16 @@
 {
   "clans": [
     {
+      "rang": 824,
+      "nom": "SupraFR",
+      "trophees": 137010,
+      "membres": 50,
+      "nous": false
+    },
+    {
       "rang": 825,
-      "nom": "BREIZH",
-      "trophees": 137004,
+      "nom": "FRANCE",
+      "trophees": 137009,
       "membres": 50,
       "nous": false
     },
@@ -16,31 +23,31 @@
     },
     {
       "rang": 827,
+      "nom": "Clan des darons",
+      "trophees": 136998,
+      "membres": 49,
+      "nous": false
+    },
+    {
+      "rang": 828,
       "nom": "LA TERRE DE FEU",
       "trophees": 136997,
       "membres": 49,
       "nous": false
     },
     {
-      "rang": 828,
-      "nom": "Clan des darons",
-      "trophees": 136991,
-      "membres": 49,
-      "nous": false
-    },
-    {
       "rang": 829,
-      "nom": "BTS SIO EFREI",
-      "trophees": 136989,
-      "membres": 49,
-      "nous": false
-    },
-    {
-      "rang": 830,
       "nom": "Clan Francais",
       "trophees": 136988,
       "membres": 48,
       "nous": true
+    },
+    {
+      "rang": 830,
+      "nom": "BTS SIO EFREI",
+      "trophees": 136986,
+      "membres": 49,
+      "nous": false
     },
     {
       "rang": 831,
@@ -58,21 +65,14 @@
     },
     {
       "rang": 833,
-      "nom": "LaPizza4Fromage",
-      "trophees": 136973,
+      "nom": "les Basques",
+      "trophees": 136970,
       "membres": 50,
       "nous": false
     },
     {
       "rang": 834,
-      "nom": "13ème clan !",
-      "trophees": 136972,
-      "membres": 47,
-      "nous": false
-    },
-    {
-      "rang": 835,
-      "nom": "les Basques",
+      "nom": "LaPizza4Fromage",
       "trophees": 136970,
       "membres": 50,
       "nous": false
