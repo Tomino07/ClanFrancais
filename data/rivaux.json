@@ -1,6 +1,13 @@
 {
   "clans": [
     {
+      "rang": 798,
+      "nom": "SupraFR",
+      "trophees": 137025,
+      "membres": 50,
+      "nous": false
+    },
+    {
       "rang": 799,
       "nom": "Armoire",
       "trophees": 137020,
@@ -30,21 +37,21 @@
     },
     {
       "rang": 803,
-      "nom": "LA TERRE DE FEU",
-      "trophees": 137014,
-      "membres": 49,
-      "nous": false
-    },
-    {
-      "rang": 804,
       "nom": "Clan Francais",
       "trophees": 137011,
       "membres": 48,
       "nous": true
     },
     {
-      "rang": 805,
+      "rang": 804,
       "nom": "-GeNeSyS-",
+      "trophees": 137011,
+      "membres": 49,
+      "nous": false
+    },
+    {
+      "rang": 805,
+      "nom": "LA TERRE DE FEU",
       "trophees": 137011,
       "membres": 49,
       "nous": false
@@ -65,13 +72,6 @@
     },
     {
       "rang": 808,
-      "nom": "Baguette Game",
-      "trophees": 136996,
-      "membres": 48,
-      "nous": false
-    },
-    {
-      "rang": 809,
       "nom": "! Innommables ¡",
       "trophees": 136996,
       "membres": 46,
