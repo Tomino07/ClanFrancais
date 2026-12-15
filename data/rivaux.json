@@ -1,25 +1,46 @@
 {
   "clans": [
     {
-      "rang": 948,
+      "rang": 945,
+      "nom": "BEBOULAND",
+      "trophees": 136565,
+      "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 946,
+      "nom": "Cat Mafia",
+      "trophees": 136557,
+      "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 947,
       "nom": "adulte fin",
       "trophees": 136551,
       "membres": 49,
       "nous": false
     },
     {
-      "rang": 949,
+      "rang": 948,
       "nom": "Gravengers",
       "trophees": 136549,
       "membres": 48,
       "nous": false
     },
     {
-      "rang": 950,
+      "rang": 949,
       "nom": "French R-evo",
       "trophees": 136548,
       "membres": 49,
       "nous": false
+    },
+    {
+      "rang": 950,
+      "nom": "Clan Francais",
+      "trophees": 136547,
+      "membres": 47,
+      "nous": true
     },
     {
       "rang": 951,
@@ -37,16 +58,16 @@
     },
     {
       "rang": 953,
-      "nom": "Clan Francais",
-      "trophees": 136546,
-      "membres": 47,
-      "nous": true
-    },
-    {
-      "rang": 954,
       "nom": "Allez les Bleus",
       "trophees": 136545,
       "membres": 45,
+      "nous": false
+    },
+    {
+      "rang": 954,
+      "nom": "Auvergnat touch",
+      "trophees": 136543,
+      "membres": 49,
       "nous": false
     },
     {
@@ -54,27 +75,6 @@
       "nom": "974",
       "trophees": 136537,
       "membres": 46,
-      "nous": false
-    },
-    {
-      "rang": 956,
-      "nom": "Auvergnat touch",
-      "trophees": 136534,
-      "membres": 49,
-      "nous": false
-    },
-    {
-      "rang": 957,
-      "nom": "les Experts",
-      "trophees": 136531,
-      "membres": 45,
-      "nous": false
-    },
-    {
-      "rang": 958,
-      "nom": "all stars....",
-      "trophees": 136520,
-      "membres": 48,
       "nous": false
     }
   ]
