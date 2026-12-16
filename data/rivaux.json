@@ -1,13 +1,6 @@
 {
   "clans": [
     {
-      "rang": 970,
-      "nom": "Astero Level 5",
-      "trophees": 136560,
-      "membres": 49,
-      "nous": false
-    },
-    {
       "rang": 971,
       "nom": "FC NAPOLEON",
       "trophees": 136559,
@@ -37,17 +30,17 @@
     },
     {
       "rang": 975,
-      "nom": "Clan Francais",
-      "trophees": 136550,
-      "membres": 47,
-      "nous": true
-    },
-    {
-      "rang": 976,
       "nom": "Gravengers",
       "trophees": 136550,
       "membres": 48,
       "nous": false
+    },
+    {
+      "rang": 976,
+      "nom": "Clan Francais",
+      "trophees": 136550,
+      "membres": 47,
+      "nous": true
     },
     {
       "rang": 977,
@@ -74,6 +67,13 @@
       "rang": 980,
       "nom": "NewWorldFR",
       "trophees": 136530,
+      "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 981,
+      "nom": "ASSE",
+      "trophees": 136525,
       "membres": 50,
       "nous": false
     }
