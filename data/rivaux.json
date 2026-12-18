@@ -1,10 +1,17 @@
 {
   "clans": [
     {
-      "rang": 963,
+      "rang": 962,
       "nom": "400% Gaulois!!!",
-      "trophees": 136580,
+      "trophees": 136581,
       "membres": 47,
+      "nous": false
+    },
+    {
+      "rang": 963,
+      "nom": "cop's fr II",
+      "trophees": 136580,
+      "membres": 44,
       "nous": false
     },
     {
@@ -24,23 +31,23 @@
     {
       "rang": 966,
       "nom": "-WarZone-",
-      "trophees": 136578,
+      "trophees": 136579,
       "membres": 49,
       "nous": false
     },
     {
       "rang": 967,
-      "nom": "all stars....",
-      "trophees": 136576,
-      "membres": 48,
-      "nous": false
+      "nom": "Clan Francais",
+      "trophees": 136578,
+      "membres": 47,
+      "nous": true
     },
     {
       "rang": 968,
-      "nom": "Clan Francais",
-      "trophees": 136574,
-      "membres": 47,
-      "nous": true
+      "nom": "all stars....",
+      "trophees": 136577,
+      "membres": 48,
+      "nous": false
     },
     {
       "rang": 969,
@@ -58,23 +65,16 @@
     },
     {
       "rang": 971,
-      "nom": "Gravengers",
-      "trophees": 136571,
-      "membres": 48,
+      "nom": "les mordus",
+      "trophees": 136572,
+      "membres": 49,
       "nous": false
     },
     {
       "rang": 972,
-      "nom": "Bzh",
-      "trophees": 136568,
-      "membres": 50,
-      "nous": false
-    },
-    {
-      "rang": 973,
-      "nom": "les mordus",
-      "trophees": 136567,
-      "membres": 49,
+      "nom": "Gravengers",
+      "trophees": 136570,
+      "membres": 48,
       "nous": false
     }
   ]
