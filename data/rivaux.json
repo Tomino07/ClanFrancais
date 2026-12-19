@@ -1,17 +1,31 @@
 {
   "clans": [
     {
-      "rang": 964,
+      "rang": 962,
+      "nom": "BVB GANG",
+      "trophees": 136585,
+      "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 963,
       "nom": "All4Win",
       "trophees": 136584,
       "membres": 50,
       "nous": false
     },
     {
-      "rang": 965,
+      "rang": 964,
       "nom": "Bzh",
       "trophees": 136584,
       "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 965,
+      "nom": "ATW",
+      "trophees": 136584,
+      "membres": 48,
       "nous": false
     },
     {
@@ -23,24 +37,24 @@
     },
     {
       "rang": 967,
+      "nom": "Clan Francais",
+      "trophees": 136581,
+      "membres": 47,
+      "nous": true
+    },
+    {
+      "rang": 968,
       "nom": "cop's fr II",
       "trophees": 136579,
       "membres": 44,
       "nous": false
     },
     {
-      "rang": 968,
+      "rang": 969,
       "nom": "bordeaux",
       "trophees": 136579,
       "membres": 47,
       "nous": false
-    },
-    {
-      "rang": 969,
-      "nom": "Clan Francais",
-      "trophees": 136577,
-      "membres": 47,
-      "nous": true
     },
     {
       "rang": 970,
@@ -58,23 +72,9 @@
     },
     {
       "rang": 972,
-      "nom": "Arkamium",
-      "trophees": 136564,
-      "membres": 49,
-      "nous": false
-    },
-    {
-      "rang": 973,
-      "nom": "les trentenaire",
-      "trophees": 136563,
-      "membres": 49,
-      "nous": false
-    },
-    {
-      "rang": 974,
-      "nom": "volcan auvergne",
-      "trophees": 136561,
-      "membres": 48,
+      "nom": "France",
+      "trophees": 136570,
+      "membres": 47,
       "nous": false
     }
   ]
