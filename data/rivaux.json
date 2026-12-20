@@ -1,13 +1,6 @@
 {
   "clans": [
     {
-      "rang": 773,
-      "nom": "Eden Légion",
-      "trophees": 137136,
-      "membres": 49,
-      "nous": false
-    },
-    {
       "rang": 774,
       "nom": "Les artilleurs",
       "trophees": 137133,
@@ -37,17 +30,17 @@
     },
     {
       "rang": 778,
+      "nom": "Breizh Royale",
+      "trophees": 137122,
+      "membres": 50,
+      "nous": false
+    },
+    {
+      "rang": 779,
       "nom": "Clan Francais",
       "trophees": 137115,
       "membres": 48,
       "nous": true
-    },
-    {
-      "rang": 779,
-      "nom": "Breizh Royale",
-      "trophees": 137115,
-      "membres": 50,
-      "nous": false
     },
     {
       "rang": 780,
@@ -58,16 +51,16 @@
     },
     {
       "rang": 781,
-      "nom": "BZH",
-      "trophees": 137108,
-      "membres": 49,
+      "nom": "Adulte & Adulte",
+      "trophees": 137107,
+      "membres": 50,
       "nous": false
     },
     {
       "rang": 782,
-      "nom": "Adulte & Adulte",
-      "trophees": 137107,
-      "membres": 50,
+      "nom": "BZH",
+      "trophees": 137105,
+      "membres": 49,
       "nous": false
     },
     {
@@ -75,6 +68,13 @@
       "nom": "As Mathyc 2",
       "trophees": 137104,
       "membres": 48,
+      "nous": false
+    },
+    {
+      "rang": 784,
+      "nom": "3 mousquetaires",
+      "trophees": 137100,
+      "membres": 50,
       "nous": false
     }
   ]
