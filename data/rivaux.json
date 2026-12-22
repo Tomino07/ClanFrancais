@@ -1,10 +1,17 @@
 {
   "clans": [
     {
-      "rang": 864,
+      "rang": 863,
       "nom": "Guerrier&Cie",
       "trophees": 136804,
       "membres": 47,
+      "nous": false
+    },
+    {
+      "rang": 864,
+      "nom": "Advengers_Fr",
+      "trophees": 136803,
+      "membres": 46,
       "nous": false
     },
     {
@@ -16,51 +23,51 @@
     },
     {
       "rang": 866,
-      "nom": "Advengers_Fr",
-      "trophees": 136800,
-      "membres": 46,
-      "nous": false
-    },
-    {
-      "rang": 867,
       "nom": "Sons of Plop",
       "trophees": 136797,
       "membres": 44,
       "nous": false
     },
     {
-      "rang": 868,
+      "rang": 867,
       "nom": "DarkAge",
       "trophees": 136797,
       "membres": 50,
       "nous": false
     },
     {
-      "rang": 869,
+      "rang": 868,
       "nom": "Clan Francais",
       "trophees": 136794,
       "membres": 47,
       "nous": true
     },
     {
-      "rang": 870,
+      "rang": 869,
       "nom": "B.E.S",
       "trophees": 136792,
       "membres": 50,
       "nous": false
     },
     {
-      "rang": 871,
+      "rang": 870,
       "nom": "\"SUPERNOVA 4\"",
       "trophees": 136792,
       "membres": 50,
       "nous": false
     },
     {
-      "rang": 872,
+      "rang": 871,
       "nom": "FRANCE",
-      "trophees": 136791,
+      "trophees": 136790,
       "membres": 47,
+      "nous": false
+    },
+    {
+      "rang": 872,
+      "nom": "18+",
+      "trophees": 136788,
+      "membres": 50,
       "nous": false
     },
     {
@@ -68,13 +75,6 @@
       "nom": "Alicanto",
       "trophees": 136787,
       "membres": 49,
-      "nous": false
-    },
-    {
-      "rang": 874,
-      "nom": "LIGHT 2.0™️",
-      "trophees": 136786,
-      "membres": 43,
       "nous": false
     }
   ]
