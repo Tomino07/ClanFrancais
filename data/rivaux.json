@@ -1,6 +1,13 @@
 {
   "clans": [
     {
+      "rang": 924,
+      "nom": "GiantFirstPlay!",
+      "trophees": 136885,
+      "membres": 50,
+      "nous": false
+    },
+    {
       "rang": 925,
       "nom": "BREIZH",
       "trophees": 136884,
@@ -30,23 +37,23 @@
     },
     {
       "rang": 929,
-      "nom": "Adulte Game",
-      "trophees": 136869,
-      "membres": 50,
-      "nous": false
-    },
-    {
-      "rang": 930,
       "nom": "Clan Francais",
       "trophees": 136865,
       "membres": 47,
       "nous": true
     },
     {
-      "rang": 931,
+      "rang": 930,
       "nom": "BREIZH",
       "trophees": 136865,
       "membres": 49,
+      "nous": false
+    },
+    {
+      "rang": 931,
+      "nom": "Adulte Game",
+      "trophees": 136865,
+      "membres": 50,
       "nous": false
     },
     {
@@ -68,13 +75,6 @@
       "nom": "CLASH ACCROS",
       "trophees": 136860,
       "membres": 50,
-      "nous": false
-    },
-    {
-      "rang": 935,
-      "nom": "3arbi 2luxe",
-      "trophees": 136854,
-      "membres": 47,
       "nous": false
     }
   ]
