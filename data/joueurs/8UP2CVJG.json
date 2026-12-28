@@ -5,8 +5,8 @@
   "niveau": 64,
   "trophees": 13000,
   "record": 13041,
-  "victoires": 3825,
-  "dons": 0,
+  "victoires": 3826,
+  "dons": 24,
   "deck": [
     {
       "nom": "Skeleton Army",
@@ -46,13 +46,57 @@
     "points": 0,
     "combats": 0,
     "aujourdhui": 0,
-    "type": "warDay",
-    "jour": 6,
-    "semaine": 3,
+    "type": "training",
+    "jour": 0,
+    "semaine": 4,
     "saison": 139
   },
   "mvps": 0,
   "combats": [
+    {
+      "date": "20261228T095510.524Z",
+      "type": "trail",
+      "mode": "Crazy_Arena_Legendary",
+      "moi": 1,
+      "adv": 0,
+      "trophees": null,
+      "adversaire": "Nikola",
+      "clanAdv": null,
+      "deckAdv": [
+        {
+          "nom": "Archers",
+          "image": "https://api-assets.clashroyale.com/cards/300/W4Hmp8MTSdXANN8KdblbtHwtsbt0o749BbxNqmJYfA8.png"
+        },
+        {
+          "nom": "Firecracker",
+          "image": "https://api-assets.clashroyale.com/cards/300/c1rL3LO1U2D9-TkeFfAC18gP3AO8ztSwrcHMZplwL2Q.png"
+        },
+        {
+          "nom": "Fireball",
+          "image": "https://api-assets.clashroyale.com/cards/300/lZD9MILQv7O-P3XBr_xOLS5idwuz3_7Ws9G60U36yhc.png"
+        },
+        {
+          "nom": "Skeleton Barrel",
+          "image": "https://api-assets.clashroyale.com/cards/300/vCB4DWCcrGbTkarjcOiVz4aNDx6GWLm0yUepg9E1MGo.png"
+        },
+        {
+          "nom": "Royal Hogs",
+          "image": "https://api-assets.clashroyale.com/cards/300/ASSQJG_MoVq9e81HZzo4bynMnyLNpNJMfSLb3hqydOw.png"
+        },
+        {
+          "nom": "Barbarian Barrel",
+          "image": "https://api-assets.clashroyale.com/cards/300/Gb0G1yNy0i5cIGUHin8uoFWxqntNtRPhY_jeMXg7HnA.png"
+        },
+        {
+          "nom": "Ronin",
+          "image": "https://api-assets.clashroyale.com/cards/300/X0dTFs7OGUavreDEzOtYd_YNZ8Zly6qgAE-dd-bNfWU.png"
+        },
+        {
+          "nom": "Mirror",
+          "image": "https://api-assets.clashroyale.com/cards/300/wC6Cm9rKLEOk72zTsukVwxewKIoO4ZcMJun54zCPWvA.png"
+        }
+      ]
+    },
     {
       "date": "20261226T064653.920Z",
       "type": "trail",
@@ -448,53 +492,14 @@
           "image": "https://api-assets.clashroyale.com/cards/300/W4Hmp8MTSdXANN8KdblbtHwtsbt0o749BbxNqmJYfA8.png"
         }
       ]
-    },
-    {
-      "date": "20261223T123052.388Z",
-      "type": "trail",
-      "mode": "Crazy_Arena_Legendary",
-      "moi": 1,
-      "adv": 2,
-      "trophees": null,
-      "adversaire": "gg",
-      "clanAdv": "ミートソースボロニア風",
-      "deckAdv": [
-        {
-          "nom": "Royal Hogs",
-          "image": "https://api-assets.clashroyale.com/cards/300/ASSQJG_MoVq9e81HZzo4bynMnyLNpNJMfSLb3hqydOw.png"
-        },
-        {
-          "nom": "Ronin",
-          "image": "https://api-assets.clashroyale.com/cards/300/X0dTFs7OGUavreDEzOtYd_YNZ8Zly6qgAE-dd-bNfWU.png"
-        },
-        {
-          "nom": "Barbarian Barrel",
-          "image": "https://api-assets.clashroyale.com/cards/300/Gb0G1yNy0i5cIGUHin8uoFWxqntNtRPhY_jeMXg7HnA.png"
-        },
-        {
-          "nom": "Arrows",
-          "image": "https://api-assets.clashroyale.com/cards/300/Flsoci-Y6y8ZFVi5uRFTmgkPnCmMyMVrU7YmmuPvSBo.png"
-        },
-        {
-          "nom": "Electro Spirit",
-          "image": "https://api-assets.clashroyale.com/cards/300/WKd4-IAFsgPpMo7dDi9sujmYjRhOMEWiE07OUJpvD9g.png"
-        },
-        {
-          "nom": "Skeleton Barrel",
-          "image": "https://api-assets.clashroyale.com/cards/300/vCB4DWCcrGbTkarjcOiVz4aNDx6GWLm0yUepg9E1MGo.png"
-        },
-        {
-          "nom": "Skeleton Army",
-          "image": "https://api-assets.clashroyale.com/cards/300/fAOToOi1pRy7svN2xQS6mDkhQw2pj9m_17FauaNqyl4.png"
-        },
-        {
-          "nom": "Fireball",
-          "image": "https://api-assets.clashroyale.com/cards/300/lZD9MILQv7O-P3XBr_xOLS5idwuz3_7Ws9G60U36yhc.png"
-        }
-      ]
     }
   ],
   "guerres": [
+    {
+      "semaine": "Saison 139 – semaine 3",
+      "points": 0,
+      "combats": 0
+    },
     {
       "semaine": "Saison 139 – semaine 2",
       "points": 0,
@@ -537,11 +542,6 @@
     },
     {
       "semaine": "Saison 137 – semaine 3",
-      "points": 0,
-      "combats": 0
-    },
-    {
-      "semaine": "Saison 137 – semaine 2",
       "points": 0,
       "combats": 0
     }
