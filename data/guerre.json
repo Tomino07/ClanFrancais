@@ -1,7 +1,7 @@
 {
   "type": "colosseum",
   "jour": 4,
-  "majAt": "2027-01-01T16:01:12Z",
+  "majAt": "2027-01-01T16:31:00Z",
   "objectif": null,
   "clans": [
     {
@@ -14,17 +14,17 @@
     },
     {
       "nom": "Eesti Leegion",
-      "points": 700,
+      "points": 900,
       "aujourdhui": 0,
-      "combats": 1,
+      "combats": 3,
       "fini": false,
       "nous": false
     },
     {
       "nom": "Clash of Zuens",
-      "points": 0,
+      "points": 200,
       "aujourdhui": 0,
-      "combats": 0,
+      "combats": 1,
       "fini": false,
       "nous": false
     },
